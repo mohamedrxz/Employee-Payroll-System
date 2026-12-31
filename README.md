@@ -21,11 +21,20 @@
 
 ![UML Class Diagram](UML_Class_Diagram.png)
 
+## ملفات المشروع
+
+- [Python](Python/) — كود النظام والاختبارات ونتائجها.
+- [Java](Java/) — كود النظام والاختبارات ونتائجها.
+- [التقرير PDF](Payroll_System_Revised.pdf) — شرح المشروع كاملًا.
+
 ## التشغيل (Run)
+
+نفّذ الأوامر التالية ابتداءً من المجلد الرئيسي للمشروع.
 
 **Python 3**
 
 ```bash
+cd Python
 python payroll.py
 python -m unittest -v test_payroll.py
 ```
@@ -33,6 +42,7 @@ python -m unittest -v test_payroll.py
 **Java (JDK 21)**
 
 ```bash
+cd Java
 javac -encoding UTF-8 Main.java PayrollTests.java
 java Main
 java PayrollTests
@@ -42,8 +52,8 @@ java PayrollTests
 
 توجد عشر حالات اختبار لكل لغة. تشمل حساب المرتبات، رفض القيم غير الصالحة، إصدار القسائم، ومنع التكرار. نجحت الحالات العشر في كل تنفيذ.
 
-- [نتائج Python](python_test_results.txt)
-- [نتائج Java](java_test_results.txt)
+- [نتائج Python](Python/python_test_results.txt)
+- [نتائج Java](Java/java_test_results.txt)
 - [مثال المخرجات](demo_output.txt)
 
 ## التقرير
