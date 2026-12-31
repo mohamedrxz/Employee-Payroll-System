@@ -1,15 +1,10 @@
-test_tc01_salaried (test_payroll.PayrollTests.test_tc01_salaried) ... ok
-test_tc02_hourly (test_payroll.PayrollTests.test_tc02_hourly) ... ok
-test_tc03_commission (test_payroll.PayrollTests.test_tc03_commission) ... ok
-test_tc04_negative_hours (test_payroll.PayrollTests.test_tc04_negative_hours) ... ok
-test_tc05_department_total (test_payroll.PayrollTests.test_tc05_department_total) ... ok
-test_tc06_net_and_association (test_payroll.PayrollTests.test_tc06_net_and_association) ... ok
-test_tc07_invalid_rate (test_payroll.PayrollTests.test_tc07_invalid_rate) ... ok
-test_tc08_aggregation (test_payroll.PayrollTests.test_tc08_aggregation) ... ok
-test_tc09_duplicate_ids (test_payroll.PayrollTests.test_tc09_duplicate_ids) ... ok
-test_tc10_bonus_and_abstraction (test_payroll.PayrollTests.test_tc10_bonus_and_abstraction) ... ok
+test_01_salaried (test_payroll.PayrollTests.test_01_salaried) ... ok
+test_02_hourly (test_payroll.PayrollTests.test_02_hourly) ... ok
+test_03_commission (test_payroll.PayrollTests.test_03_commission) ... ok
+test_04_payslip (test_payroll.PayrollTests.test_04_payslip) ... ok
+test_05_department (test_payroll.PayrollTests.test_05_department) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.001s
+Ran 5 tests in 0.002s
 
 OK
