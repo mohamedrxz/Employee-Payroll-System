@@ -1,6 +1,0 @@
-TC-01 PASS
-TC-02 PASS
-TC-03 PASS
-TC-04 PASS
-TC-05 PASS
-5 tests passed
