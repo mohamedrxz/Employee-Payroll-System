@@ -1,4 +1,0 @@
-P-E101 | 2026-12-26 | E101 - Ahmed Ali | Gross: 4500.00 | Tax: 450.00 | Net: 4050.00
-P-E102 | 2026-12-26 | E102 - Sara Mahmoud | Gross: 3000.00 | Tax: 300.00 | Net: 2700.00
-P-E103 | 2026-12-26 | E103 - Khaled Omar | Gross: 3500.00 | Tax: 350.00 | Net: 3150.00
-Total gross payroll: 11000.00
